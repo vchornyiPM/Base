@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(cmd /c \"dir /b \\\\\"C:\\\\Users\\\\vchornyi\\\\Documents\\\\AISDLC\\\\BASE Portable Charging points Startup\\\\base-prototype\\\\\"\")",
+      "Bash(powershell -Command \"Get-ChildItem 'C:\\\\Users\\\\vchornyi\\\\Documents\\\\AISDLC\\\\BASE Portable Charging points Startup\\\\base-prototype' | Where-Object { \\\\$_.Name -ne 'node_modules' } | Select-Object Name, PSIsContainer\")",
+      "Bash(echo $PWD)",
+      "Bash(powershell.exe -Command \"Write-Host 'test'\" 2>&1)",
+      "WebFetch(domain:expo.dev)",
+      "Bash(powershell -Command \"Set-Location 'C:\\\\Users\\\\vchornyi\\\\Documents\\\\AISDLC\\\\BASE Portable Charging points Startup\\\\base-prototype'; git status 2>&1\")"
+    ]
+  }
+}
